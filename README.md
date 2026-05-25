@@ -107,3 +107,46 @@ Grupslec/
 ├── gui/
 ├── utils/
 └── dist/
+```
+
+---
+
+# 🛠️ Cara Menjalankan Project
+
+Ikuti langkah-langkah berikut untuk menjalankan aplikasi Grupslec di komputer Anda:
+
+## 1. Persiapan Lingkungan (Virtual Environment)
+Aplikasi ini menggunakan virtual environment Python untuk mengisolasi dependensi. Aktifkan virtual environment dengan perintah berikut sesuai sistem operasi Anda:
+
+**Linux / macOS:**
+```bash
+source .venv/bin/activate
+```
+
+**Windows (PowerShell):**
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**Windows (CMD):**
+```cmd
+.venv\Scripts\activate.bat
+```
+
+## 2. Instalasi Dependensi
+Setelah virtual environment aktif, instal seluruh library yang dibutuhkan dengan menjalankan perintah:
+```bash
+pip install -r requirements.txt
+```
+
+## 3. Jalankan Aplikasi
+Jalankan file utama `main.py` menggunakan perintah berikut:
+```bash
+python main.py
+```
+
+### 💡 Alternatif Menjalankan Tanpa Aktivasi Manual (Linux/macOS)
+Anda juga dapat menjalankan aplikasi secara instan tanpa mengaktifkan virtual environment secara manual terlebih dahulu:
+```bash
+.venv/bin/python main.py
+```
